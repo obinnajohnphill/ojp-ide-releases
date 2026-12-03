@@ -1,0 +1,30 @@
+# OJP IDE Proprietary Software Licence
+
+**Copyright © 2026 OJP Applications Ltd. All rights reserved.**
+
+OJP IDE, including its source code, object code, user interface, AI agent
+orchestration, model integrations, context management, terminal integration,
+project intelligence, documentation and associated materials, is proprietary
+software owned by **OJP Applications Ltd** or its licensors.
+
+No licence or right is granted except as expressly set out in the OJP IDE
+End-User Licence Agreement (`EULA.md`) or a separate written agreement signed by
+OJP Applications Ltd.
+
+You may not copy, modify, distribute, sublicense, sell, rent, lease, publish,
+mirror, reverse engineer or create derivative works from OJP IDE except:
+
+1. as expressly permitted by the EULA;
+2. as required by applicable law that cannot be excluded by contract; or
+3. with prior written permission from OJP Applications Ltd.
+
+Third-party components included with OJP IDE remain under their own licences.
+See `THIRD_PARTY_NOTICES.md` and the licence files included with those
+components. Nothing in this notice limits rights granted by those third-party
+licences.
+
+OJP IDE is provided “as is” to the extent permitted by law, without warranties
+or conditions of any kind, except as expressly stated in the EULA or a separate
+written agreement.
+
+For licensing enquiries: **hello@ojpapps.com**

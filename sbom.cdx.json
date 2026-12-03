@@ -1,0 +1,2615 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:49c46753-a6b8-4ea4-9f78-36aff860eb65",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-03T09:19:25.533Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "npm",
+        "name": "cli",
+        "version": "10.9.8"
+      }
+    ],
+    "component": {
+      "bom-ref": "ojp-ide@1.1.2",
+      "type": "library",
+      "name": "ojp-ide",
+      "version": "1.1.2",
+      "scope": "required",
+      "author": "OJP Applications Ltd",
+      "description": "OJP IDE — a focused desktop IDE with local coding agents.",
+      "purl": "pkg:npm/ojp-ide@1.1.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": ""
+        },
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://ojpapps.com"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "@codemirror/autocomplete@6.20.4",
+      "type": "library",
+      "name": "@codemirror/autocomplete",
+      "version": "6.20.4",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Autocompletion for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/autocomplete@6.20.4",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/autocomplete"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/autocomplete/-/autocomplete-6.20.4.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/autocomplete.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c85f1184e7f6497960d34faab6ea732e1ae095c6aceb56e8a9a38d88d71b3c879b1c2a49a1ca6a4c103a772aed52b40ee3b86ac9375ea1bff75e7622953ed369"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/commands@6.11.2",
+      "type": "library",
+      "name": "@codemirror/commands",
+      "version": "6.11.2",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Collection of editing commands for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/commands@6.11.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/commands"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/commands/-/commands-6.11.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/commands.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "35b1fa43d966717bdff6ce7f98c248c0bd878e5d8d11db0dfdd0e57b31a768539080d679f5d4fb9dd2947f6d7f3c88c969c0ff4e2d887e2e13b0190ee961efb2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-css@6.3.1",
+      "type": "library",
+      "name": "@codemirror/lang-css",
+      "version": "6.3.1",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "CSS language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-css@6.3.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-css"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-css/-/lang-css-6.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/lang-css.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/codemirror/lang-css#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/codemirror/lang-css/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "92be5fc011a21ad9b3ea5d0b48921b9e8f50ae27cd314bac8af1db9c0d47e839aacb81d916d7b75002028b1d55b8aa3494c3ca42bdaba81fb40642a2fd2dc48e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-html@6.4.12",
+      "type": "library",
+      "name": "@codemirror/lang-html",
+      "version": "6.4.12",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "HTML language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-html@6.4.12",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-html"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-html/-/lang-html-6.4.12.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/lang-html.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a70d91796294a9291bbe1efa4404f8358c62a2046ef8f5a4476ba40303bdb8e82b9bcba2a64ce3b4a2ad369c9e010c073aac44792bc05d9eafaf701fc81f72ff"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-javascript@6.2.5",
+      "type": "library",
+      "name": "@codemirror/lang-javascript",
+      "version": "6.2.5",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "JavaScript language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-javascript@6.2.5",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-javascript"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-javascript/-/lang-javascript-6.2.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/lang-javascript.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/codemirror/lang-javascript#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/codemirror/lang-javascript/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cc3e1ee664bee7486d4bb17e4d88c13ec8881466a77d5aa0e07c94cfa58d16292038f7f60602a5c7e4d079d235c3a9ff22a4415416c15a618574b07feeec4ee0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-json@6.0.2",
+      "type": "library",
+      "name": "@codemirror/lang-json",
+      "version": "6.0.2",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "JSON language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-json@6.0.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-json"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-json/-/lang-json-6.0.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/lang-json.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/codemirror/lang-json#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/codemirror/lang-json/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c763ad3be02fc041eb130474172c8fb5f0d48a5a06deb9d54d2655d56f14b5e68b2fcfcc6a341df03a6f51bd985730befd3d7c6920efd07f66bbec70d044ada1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-markdown@6.5.3",
+      "type": "library",
+      "name": "@codemirror/lang-markdown",
+      "version": "6.5.3",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Markdown language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-markdown@6.5.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-markdown"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-markdown/-/lang-markdown-6.5.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/lang-markdown.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "80d7c5622e634ba264583e642d6ddc5c1de0dae31879cf70ce362eacc2c31de0743f63e973f41ef14b43bfb1014790733d06e4696dffe74fbba8bb52fffd4fab"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-php@6.0.2",
+      "type": "library",
+      "name": "@codemirror/lang-php",
+      "version": "6.0.2",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "PHP language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-php@6.0.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-php"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-php/-/lang-php-6.0.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/lang-php.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/codemirror/lang-php#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/codemirror/lang-php/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "64acb6bf59fc15cf281178f44e1d0f50c5f3409d00211e9369953e3db0c713117076efa0bb3380e239821d2d4dcf8bdb15ecf00fb2f205d0e775d48979270c08"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lang-python@6.2.1",
+      "type": "library",
+      "name": "@codemirror/lang-python",
+      "version": "6.2.1",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Python language support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lang-python@6.2.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lang-python"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lang-python/-/lang-python-6.2.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/codemirror/lang-python.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/codemirror/lang-python#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/codemirror/lang-python/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2118c2f11501867f66191f72c1e70d841e75c9e3d608682f1df63595637f32ba7770ab87af48ac0ca89afbd1e7be18963673296c6856ae486e58e734f5ec51cb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/language@6.13.1",
+      "type": "library",
+      "name": "@codemirror/language",
+      "version": "6.13.1",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Language support infrastructure for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/language@6.13.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/language"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/language/-/language-6.13.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/language.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cdfbd4dabdd3cb29502cc8ffb5efb90a7434ad2a998bc075a130816d091a81c2d6e1773a8a669beaa37ea44261b2e34e2da26a891c815e9f548560350e156f0f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/legacy-modes@6.5.5",
+      "type": "library",
+      "name": "@codemirror/legacy-modes",
+      "version": "6.5.5",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Collection of ported legacy language modes for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/legacy-modes@6.5.5",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/legacy-modes"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/legacy-modes/-/legacy-modes-6.5.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/legacy-modes.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f65b53db5e2831bdd8d70e5e0193128a0ceb8f3667308d966b715eabbdeb53f8b80b9e8c930ae97ecc1f4183abdbc0b9a57afa756c2ca4d4ccc9e1d797358cc6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/lint@6.9.8",
+      "type": "library",
+      "name": "@codemirror/lint",
+      "version": "6.9.8",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Linting support for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/lint@6.9.8",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/lint"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/lint/-/lint-6.9.8.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/lint.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a8dbed704ef7c54b68fc3d51bed812448e00d4783c7a4c65bed6698c7a5da62b0b067872bbcd8450424c1206b1923b90080f2faa7af294435628eb040c238773"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/search@6.7.3",
+      "type": "library",
+      "name": "@codemirror/search",
+      "version": "6.7.3",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Search functionality for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/search@6.7.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/search"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/search/-/search-6.7.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/search.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a43ddb38d314873920e3e713a64de6921dd402f7896d9e5f86a3e546162c3fb9a004f106872cbef1a52fcbb36082c73c32564c912d52286cc2ee214687862453"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/state@6.7.6",
+      "type": "library",
+      "name": "@codemirror/state",
+      "version": "6.7.6",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Editor state data structures for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/state@6.7.6",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/state"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/state/-/state-6.7.6.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/state.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "900cfe027711b4ab8892779dc53d5bab85f05efe14a3085b9075359b23ebb556ff8d9b48996b95e415f3bf9bcaea2de46000ac76266240a15043932aede956f3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/streamparser@6.0.0",
+      "type": "library",
+      "name": "@codemirror/streamparser",
+      "version": "6.0.0",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Types for CodeMirror-5-style stream parsers",
+      "purl": "pkg:npm/%40codemirror/streamparser@6.0.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/streamparser"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/streamparser/-/streamparser-6.0.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/streamparser.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "25314f17ac6b7e3b749a77c63e0cdc2e2330626bc8c8d6a88b3a7c058ceff0513c2ab4fa181183675f74aedb7e3bb5a47b7806fcc147ca263d60635e8a6a1fe3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@codemirror/view@6.44.2",
+      "type": "library",
+      "name": "@codemirror/view",
+      "version": "6.44.2",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "DOM view component for the CodeMirror code editor",
+      "purl": "pkg:npm/%40codemirror/view@6.44.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@codemirror/view"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@codemirror/view/-/view-6.44.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/codemirror/view.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ef2c5387bfa209bc4857d4022405659188d657f4c21c3d3398b21a211dcd39be3b629096c1552e1549c7c24442df3fbc717360789ceb0b2e10b654777d5b7992"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@fontsource-variable/jetbrains-mono@5.3.0",
+      "type": "library",
+      "name": "@fontsource-variable/jetbrains-mono",
+      "version": "5.3.0",
+      "scope": "required",
+      "author": "Google Inc.",
+      "description": "Self-host the JetBrains Mono font in a neatly bundled NPM package.",
+      "purl": "pkg:npm/%40fontsource-variable/jetbrains-mono@5.3.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@fontsource-variable/jetbrains-mono"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@fontsource-variable/jetbrains-mono/-/jetbrains-mono-5.3.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/fontsource/font-files.git"
+        },
+        {
+          "type": "website",
+          "url": "https://fontsource.org/fonts/jetbrains-mono"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/fontsource/font-files/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "177db1a52d8db06628422d800d290a4e0a498fba336a3b0680327cc284e7aa398807e7710c8a889a3978a57655104c6ef14159da7761997d7c1014bf85dcf72f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "OFL-1.1"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/common@1.5.7",
+      "type": "library",
+      "name": "@lezer/common",
+      "version": "1.5.7",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Syntax tree data structure and parser interfaces for the lezer parser",
+      "purl": "pkg:npm/%40lezer/common@1.5.7",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/common"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/common/-/common-1.5.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/common.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dfedcf37e33fdf14a3ae5433f3fc013ce97e258189f86dfb66ccc77e7869845c23e35a8f50fc6ccf858489cdd9c95a4bdb7ad7d6a79f686ab3d2503b8c652ac2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/css@1.3.9",
+      "type": "library",
+      "name": "@lezer/css",
+      "version": "1.3.9",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "lezer-based CSS grammar",
+      "purl": "pkg:npm/%40lezer/css@1.3.9",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/css"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/css/-/css-1.3.9.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/css.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "666ce0bd338174958622c63f22d01f37b516f0357cd36a191be8de1ba139d3c4b0133cf9621b806a3a6da563c80af232a98003dbe56331d392e341a01a4c8439"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/highlight@1.2.5",
+      "type": "library",
+      "name": "@lezer/highlight",
+      "version": "1.2.5",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Highlighting system for Lezer parse trees",
+      "purl": "pkg:npm/%40lezer/highlight@1.2.5",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/highlight"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/highlight/-/highlight-1.2.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/highlight.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3b518c54a82d7f962ca45691ce99aa91580cb489361c6f6e3006c7eb074021d361dd35730ac721ffe7118beea5dbffd418329ee8d07d056ddcbee4797b3310d3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/html@1.3.13",
+      "type": "library",
+      "name": "@lezer/html",
+      "version": "1.3.13",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "lezer-based HTML grammar",
+      "purl": "pkg:npm/%40lezer/html@1.3.13",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/html"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/html/-/html-1.3.13.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/lezer-parser/html.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/lezer-parser/html#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lezer-parser/html/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a08ee7e8d26697bdbd9bba639bd96f2ef9976dda0ca22d9ffb5a7048326497d77af331abedaf41b73f0d7474c6419b56d83036e726debaffd2c836fd0f9b6c7a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/javascript@1.5.7",
+      "type": "library",
+      "name": "@lezer/javascript",
+      "version": "1.5.7",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "lezer-based JavaScript grammar",
+      "purl": "pkg:npm/%40lezer/javascript@1.5.7",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/javascript"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/javascript/-/javascript-1.5.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/javascript.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a37467f93ccab8ddb9b1d20b3991578bc873e0afde77838ad08f90ac08bb6739f7b574416667ec42b6692d7e3b6582bfad953c56ee232e4cf848e49847305f8f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/json@1.0.3",
+      "type": "library",
+      "name": "@lezer/json",
+      "version": "1.0.3",
+      "scope": "required",
+      "author": "Arun Srinivasan",
+      "description": "lezer-based JSON grammar",
+      "purl": "pkg:npm/%40lezer/json@1.0.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/json"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/json/-/json-1.0.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/lezer-parser/json.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/lezer-parser/json#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lezer-parser/json/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04ff4acdd17d637e4f0e9bf4e2bd157924ca0dea31e6f56bdde7c4ede05bc77af8b37a0d2dfba77217a36618c0ae67a27811fe9d53a9808881269100bfc8a5a9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/lr@1.4.13",
+      "type": "library",
+      "name": "@lezer/lr",
+      "version": "1.4.13",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Incremental parser",
+      "purl": "pkg:npm/%40lezer/lr@1.4.13",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/lr"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/lr/-/lr-1.4.13.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/lr.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "133eaa17dad776747fee14dc03a907ab5b9370f57ed7b8725058e21c1558362d1af354e06e40b44b088dbf172e50c92f5fba61ba14c7a3e4005e1f4bda48c676"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/markdown@1.8.3",
+      "type": "library",
+      "name": "@lezer/markdown",
+      "version": "1.8.3",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Incremental Markdown parser that consumes and emits Lezer trees",
+      "purl": "pkg:npm/%40lezer/markdown@1.8.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/markdown"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/markdown/-/markdown-1.8.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/markdown.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ac8e4137a2295a68a0b543f0bd6bc5724f3f9e9b4c87262c8442829f2a689ccbbc07e94196dd5df6b31bc079b87a34bec1dd5fc1de8fee18005998ab7d9d6562"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/php@1.0.6",
+      "type": "library",
+      "name": "@lezer/php",
+      "version": "1.0.6",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Lezer-based PHP grammar",
+      "purl": "pkg:npm/%40lezer/php@1.0.6",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/php"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/php/-/php-1.0.6.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/php.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "409db13573e6b26fd9dc8a5386af1f9c9ac4215a7186c2288fa199056d0960477f97dcf1a49656db5e97e1fcea418e2f82974622e9b2a6f238b908dde2d9d8b7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lezer/python@1.1.20",
+      "type": "library",
+      "name": "@lezer/python",
+      "version": "1.1.20",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Lezer-based Python grammar",
+      "purl": "pkg:npm/%40lezer/python@1.1.20",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lezer/python"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lezer/python/-/python-1.1.20.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/lezer/python.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a4783c5627a1997649667ab3b60fd0a3fe0d692179fdaf485b6b5625cb5b6580ff08f18ad3a4cd3f7891cb2c43180faaa407884bd31cd59aa4e0f2018d6ad2ba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lydell/node-pty@1.2.0-beta.18",
+      "type": "library",
+      "name": "@lydell/node-pty",
+      "version": "1.2.0-beta.18",
+      "scope": "required",
+      "author": "Simon Lydell",
+      "description": "Smaller distribution of node-pty.",
+      "purl": "pkg:npm/%40lydell/node-pty@1.2.0-beta.18",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lydell/node-pty"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lydell/node-pty/-/node-pty-1.2.0-beta.18.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/lydell/node-pty.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/lydell/node-pty#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lydell/node-pty/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af2cb896245cc3a40104a58321b2604d6ecfc3c348db18eb8bfe6cfcb660fe327c65583c320035c48fef8e94f9a93bc3bcf8d4a54e4dc9b241aca4602bf42f94"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lydell/node-pty-darwin-arm64@1.2.0-beta.18",
+      "type": "library",
+      "name": "@lydell/node-pty-darwin-arm64",
+      "version": "1.2.0-beta.18",
+      "scope": "optional",
+      "description": "The node-pty package, stripped down only for darwin-arm64.",
+      "purl": "pkg:npm/%40lydell/node-pty-darwin-arm64@1.2.0-beta.18",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lydell/node-pty-darwin-arm64"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lydell/node-pty-darwin-arm64/-/node-pty-darwin-arm64-1.2.0-beta.18.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/lydell/node-pty.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/lydell/node-pty#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lydell/node-pty/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8098b378d1e490a0a8820b63e50d327f86ed2ba74f7ebec4d3add2ace8758c75e9dc8ca3884ad4e0ac13ec29f6f6a6ff398e69068fd4b5cb5e9e5d3733206d02"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@lydell/node-pty-darwin-x64@1.2.0-beta.18",
+      "type": "library",
+      "name": "@lydell/node-pty-darwin-x64",
+      "version": "1.2.0-beta.18",
+      "scope": "optional",
+      "description": "The node-pty package, stripped down only for darwin-x64.",
+      "purl": "pkg:npm/%40lydell/node-pty-darwin-x64@1.2.0-beta.18",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@lydell/node-pty-darwin-x64"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@lydell/node-pty-darwin-x64/-/node-pty-darwin-x64-1.2.0-beta.18.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/lydell/node-pty.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/lydell/node-pty#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lydell/node-pty/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c67250cfe8b9bfba64475c68d787df4f0bcc9b60e82b72aa3c0090689ab1b4c56433ba23bf5e3f2a691a5768ed7bb434048cdf53e55b29550bf5999fdb71bc55"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@marijn/find-cluster-break@1.0.4",
+      "type": "library",
+      "name": "@marijn/find-cluster-break",
+      "version": "1.0.4",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Find the position of grapheme cluster breaks in a string",
+      "purl": "pkg:npm/%40marijn/find-cluster-break@1.0.4",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@marijn/find-cluster-break"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@marijn/find-cluster-break/-/find-cluster-break-1.0.4.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/marijn/find-cluster-break.git"
+        },
+        {
+          "type": "website",
+          "url": "https://code.haverbeke.berlin/marijn/find-cluster-break"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://code.haverbeke.berlin/marijn/find-cluster-break/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5b2d15efe4865239c5f7f4e488cd612950cf8fb8ca5ddb8f35ba0c56d1d303c77248c5115aa7e0fc967d1364aaf09812266925ee4ed07bd14b78c4ab4ab69699"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@replit/codemirror-indentation-markers@6.5.3",
+      "type": "library",
+      "name": "@replit/codemirror-indentation-markers",
+      "version": "6.5.3",
+      "scope": "required",
+      "author": "Sergei Chestakov",
+      "description": "Render indentation markers in CodeMirror",
+      "purl": "pkg:npm/%40replit/codemirror-indentation-markers@6.5.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@replit/codemirror-indentation-markers"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@replit/codemirror-indentation-markers/-/codemirror-indentation-markers-6.5.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/replit/codemirror-indentation-markers.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/replit/codemirror-indentation-markers#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/replit/codemirror-indentation-markers/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84be527efc370b5be083b1a894b7bfbb15f94f7b6680e037673aa532fe3bce353538de75a733568956d2db6a21e9cad886d561bfc6f781d5f0a18a7efb68a51f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@replit/codemirror-minimap@0.5.2",
+      "type": "library",
+      "name": "@replit/codemirror-minimap",
+      "version": "0.5.2",
+      "scope": "required",
+      "author": "Brady Madden",
+      "purl": "pkg:npm/%40replit/codemirror-minimap@0.5.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@replit/codemirror-minimap"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@replit/codemirror-minimap/-/codemirror-minimap-0.5.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/replit/codemirror-minimap.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/replit/codemirror-minimap#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/replit/codemirror-minimap/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "78d02da6bd21386d3dff9cea010e4f9206446f757f3078b7d337a7b42c6247bdebfaeb51da6f7254c0a90667ec59b6fc996c545a13063e21f1339845b67b1c40"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@xterm/addon-fit@0.11.0",
+      "type": "library",
+      "name": "@xterm/addon-fit",
+      "version": "0.11.0",
+      "scope": "required",
+      "author": "The xterm.js authors",
+      "purl": "pkg:npm/%40xterm/addon-fit@0.11.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@xterm/addon-fit"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@xterm/addon-fit/-/addon-fit-0.11.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/xtermjs/xterm.js.git#master"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/xtermjs/xterm.js/tree/master#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/xtermjs/xterm.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8d87204fac6d558867860c61dd08180e79cd3184dc7fc1256f1c45cd7d08668faf69b42a48f0230b7735c09aca079135f55c107a2f3d40289964ff3a0c23c5ee"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@xterm/addon-web-links@0.12.0",
+      "type": "library",
+      "name": "@xterm/addon-web-links",
+      "version": "0.12.0",
+      "scope": "required",
+      "author": "The xterm.js authors",
+      "purl": "pkg:npm/%40xterm/addon-web-links@0.12.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@xterm/addon-web-links"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@xterm/addon-web-links/-/addon-web-links-0.12.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/xtermjs/xterm.js.git#master"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/xtermjs/xterm.js/tree/master#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/xtermjs/xterm.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e129a89b744fc95a7b64c60e603a02ffd78624926a6219cf2c61aa27ac0e05f07c5713d588935229d81161bf0da5a33a6127a510a6c0d924ad0fb946caa6a86f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@xterm/xterm@6.0.0",
+      "type": "library",
+      "name": "@xterm/xterm",
+      "version": "6.0.0",
+      "scope": "required",
+      "description": "Full xterm terminal, in your browser",
+      "purl": "pkg:npm/%40xterm/xterm@6.0.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@xterm/xterm"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@xterm/xterm/-/xterm-6.0.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/xtermjs/xterm.js.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/xtermjs/xterm.js#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/xtermjs/xterm.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4d0c037501adc300edfb67202832e7d0845a4b162ed6d4948e029aad20e450cd193624915c5a63c44b2f73f66073992ae68989f95d1af3f908336583dec30e62"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "crelt@1.0.7",
+      "type": "library",
+      "name": "crelt",
+      "version": "1.0.7",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Tiny DOM-element-creation utility",
+      "purl": "pkg:npm/crelt@1.0.7",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/crelt"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/crelt/-/crelt-1.0.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/marijn/crelt.git"
+        },
+        {
+          "type": "website",
+          "url": "https://code.haverbeke.berlin/marijn/crelt"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://code.haverbeke.berlin/marijn/crelt/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "68ae816d67e17f853fc0270b1ca3c997fc5ae95915b2d45a3f2c16b4c286c2e38b73fc194f2418ba8c60bd99cdb01befeca83761305061804282072f890733b8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "diff@8.0.4",
+      "type": "library",
+      "name": "diff",
+      "version": "8.0.4",
+      "scope": "required",
+      "description": "A JavaScript text diff implementation.",
+      "purl": "pkg:npm/diff@8.0.4",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/diff"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/diff/-/diff-8.0.4.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/kpdecker/jsdiff.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/kpdecker/jsdiff#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "http://github.com/kpdecker/jsdiff/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0cf8b41668e2494e44bd0574fbe1850ce27d012414545879903f8ecce9d8762ee7dd6a66f6159619f07f3b66e57c770c5532f95a44174a74622bd99a921adc9f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "ignore@7.0.17",
+      "type": "library",
+      "name": "ignore",
+      "version": "7.0.17",
+      "scope": "required",
+      "author": "kael",
+      "description": "Ignore is a manager and filter for .gitignore rules, the one used by eslint, gitbook and many others.",
+      "purl": "pkg:npm/ignore@7.0.17",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/ignore"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ignore/-/ignore-7.0.17.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/kaelzhang/node-ignore.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/kaelzhang/node-ignore#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/kaelzhang/node-ignore/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d1cdf37014655a670a85c21059c9339189dc251bf91c707c3b7db03bf15c58bf030d758326088417a497f5385b4efe61fde67ec492be56f0e38d0f9c409869dd"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "lucide-react@0.468.0",
+      "type": "library",
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "scope": "required",
+      "author": "Eric Fennis",
+      "description": "A Lucide icon library package for React applications",
+      "purl": "pkg:npm/lucide-react@0.468.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/lucide-react"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-0.468.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/lucide-icons/lucide.git"
+        },
+        {
+          "type": "website",
+          "url": "https://lucide.dev"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/lucide-icons/lucide/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ea4a184619ccd8dd0619921d5f349e88dc20bafd60b7f1408d93a23e5efaae8062df12845dae1699fa71810c134cbe0a8a95e379fae77f7a15e08b18862e0914"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "pyright@1.1.414",
+      "type": "library",
+      "name": "pyright",
+      "version": "1.1.414",
+      "scope": "required",
+      "author": "Microsoft Corporation",
+      "description": "Type checker for the Python language",
+      "purl": "pkg:npm/pyright@1.1.414",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/pyright"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/pyright/-/pyright-1.1.414.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/Microsoft/pyright.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/Microsoft/pyright#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/Microsoft/pyright/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "14f6596f9d637a90d7e1e3fb4c460378d16d984dd683092411c269bc7dff426512b23d04032dcb5eefb10784ff1560de8edb179427c5affadb5858f0bb0b97c3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react@19.3.1",
+      "type": "library",
+      "name": "react",
+      "version": "19.3.1",
+      "scope": "required",
+      "description": "React is a JavaScript library for building user interfaces.",
+      "purl": "pkg:npm/react@19.3.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/react/react/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react-dom@19.3.1",
+      "type": "library",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "scope": "required",
+      "description": "React package for working with the DOM.",
+      "purl": "pkg:npm/react-dom@19.3.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/react-dom"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/react/react/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "scheduler@0.28.0",
+      "type": "library",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "scope": "required",
+      "description": "Cooperative scheduler for the browser environment.",
+      "purl": "pkg:npm/scheduler@0.28.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/scheduler"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/react/react/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8eea2b7c2988908c3cb53fa9e415d29ba3c98d017fc9c11898acb3511088b7f45a64884bf8fba56d0f58bb6cf51dd3890dda834e5c40d7ec4a0661d726c73303"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "style-mod@4.1.5",
+      "type": "library",
+      "name": "style-mod",
+      "version": "4.1.5",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "A minimal CSS module shim",
+      "purl": "pkg:npm/style-mod@4.1.5",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/style-mod"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/style-mod/-/style-mod-4.1.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://code.haverbeke.berlin/marijn/style-mod.git"
+        },
+        {
+          "type": "website",
+          "url": "https://code.haverbeke.berlin/marijn/style-mod"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://code.haverbeke.berlin/marijn/style-mod/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "590da594265af6c65290903e68ec298390e47db01714a1a1fffb773114c17abb85892042f865d499b073af0ddb5f26e809601bb425bd2270df06c5eb443feb02"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "typescript@5.9.3",
+      "type": "library",
+      "name": "typescript",
+      "version": "5.9.3",
+      "scope": "required",
+      "author": "Microsoft Corp.",
+      "description": "TypeScript is a language for application scale JavaScript development",
+      "purl": "pkg:npm/typescript@5.9.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/typescript"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/microsoft/TypeScript.git"
+        },
+        {
+          "type": "website",
+          "url": "https://www.typescriptlang.org/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/microsoft/TypeScript/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "typescript-language-server@6.1.0",
+      "type": "library",
+      "name": "typescript-language-server",
+      "version": "6.1.0",
+      "scope": "required",
+      "author": "TypeFox and others",
+      "description": "Language Server Protocol (LSP) implementation for TypeScript using tsserver",
+      "purl": "pkg:npm/typescript-language-server@6.1.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/typescript-language-server"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/typescript-language-server/-/typescript-language-server-6.1.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/typescript-language-server/typescript-language-server.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/typescript-language-server/typescript-language-server#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/typescript-language-server/typescript-language-server/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fcefddaf609bbc34b55bd8ca25c050c64e166a0510f7ba016fc93f7aaf5c3ac96c6ed02e0b60433e991c50bc44d9211988f209bd534b78d8cb65ef61425d7309"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "w3c-keyname@2.2.8",
+      "type": "library",
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "scope": "required",
+      "author": "Marijn Haverbeke",
+      "description": "Get a KeyboardEvent.key-style string from an event",
+      "purl": "pkg:npm/w3c-keyname@2.2.8",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/w3c-keyname"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/w3c-keyname/-/w3c-keyname-2.2.8.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/marijnh/w3c-keyname.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/marijnh/w3c-keyname#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/marijnh/w3c-keyname/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "769a2306136c08d37b4fcd939bb936e80e86f4c2f7364843b27c3d9ff7a8c52465541078084b4843f29308b2361707f76ad6925d1858164422dd29671703ef3d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "ws@8.23.1",
+      "type": "library",
+      "name": "ws",
+      "version": "8.23.1",
+      "scope": "required",
+      "author": "Einar Otto Stangvik",
+      "description": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js",
+      "purl": "pkg:npm/ws@8.23.1",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/ws"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ws/-/ws-8.23.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/websockets/ws.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/websockets/ws"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/websockets/ws/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d6bcd60d237434e8b7b69c201ec404c63591a0a506b630a427681945a691b738582dba0ccad388f698fd3d4ef20a0637edabaa75de0ec8ba1f6436e47ae6663c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "zustand@5.1.0",
+      "type": "library",
+      "name": "zustand",
+      "version": "5.1.0",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "🐻 Bear necessities for state management in React",
+      "purl": "pkg:npm/zustand@5.1.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/zustand"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zustand/-/zustand-5.1.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/zustand.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/zustand"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/zustand/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "72225994fe3c3353d341b550abcd421951711d32e964dac58caab08ed094df8016b974d94ff8eb177a7df9f23ce027f579208c2daa71a81cbf48d4dfc0e06ea8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ojp-ide@1.1.2",
+      "dependsOn": [
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/commands@6.11.2",
+        "@codemirror/lang-css@6.3.1",
+        "@codemirror/lang-html@6.4.12",
+        "@codemirror/lang-javascript@6.2.5",
+        "@codemirror/lang-json@6.0.2",
+        "@codemirror/lang-markdown@6.5.3",
+        "@codemirror/lang-php@6.0.2",
+        "@codemirror/lang-python@6.2.1",
+        "@codemirror/language@6.13.1",
+        "@codemirror/legacy-modes@6.5.5",
+        "@codemirror/lint@6.9.8",
+        "@codemirror/search@6.7.3",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@fontsource-variable/jetbrains-mono@5.3.0",
+        "@lezer/highlight@1.2.5",
+        "@lydell/node-pty@1.2.0-beta.18",
+        "@replit/codemirror-indentation-markers@6.5.3",
+        "@replit/codemirror-minimap@0.5.2",
+        "@xterm/addon-fit@0.11.0",
+        "@xterm/addon-web-links@0.12.0",
+        "@xterm/xterm@6.0.0",
+        "diff@8.0.4",
+        "ignore@7.0.17",
+        "lucide-react@0.468.0",
+        "pyright@1.1.414",
+        "react@19.3.1",
+        "react-dom@19.3.1",
+        "typescript@5.9.3",
+        "typescript-language-server@6.1.0",
+        "ws@8.23.1",
+        "zustand@5.1.0",
+        "@lydell/node-pty-darwin-arm64@1.2.0-beta.18",
+        "@lydell/node-pty-darwin-x64@1.2.0-beta.18"
+      ]
+    },
+    {
+      "ref": "@codemirror/autocomplete@6.20.4",
+      "dependsOn": [
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/commands@6.11.2",
+      "dependsOn": [
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-css@6.3.1",
+      "dependsOn": [
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@lezer/common@1.5.7",
+        "@lezer/css@1.3.9"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-html@6.4.12",
+      "dependsOn": [
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/lang-css@6.3.1",
+        "@codemirror/lang-javascript@6.2.5",
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/html@1.3.13",
+        "@lezer/common@1.5.7",
+        "@lezer/css@1.3.9"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-javascript@6.2.5",
+      "dependsOn": [
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/language@6.13.1",
+        "@codemirror/lint@6.9.8",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/common@1.5.7",
+        "@lezer/javascript@1.5.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-json@6.0.2",
+      "dependsOn": [
+        "@codemirror/language@6.13.1",
+        "@lezer/json@1.0.3"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-markdown@6.5.3",
+      "dependsOn": [
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/lang-html@6.4.12",
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/markdown@1.8.3",
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-php@6.0.2",
+      "dependsOn": [
+        "@codemirror/lang-html@6.4.12",
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@lezer/common@1.5.7",
+        "@lezer/php@1.0.6"
+      ]
+    },
+    {
+      "ref": "@codemirror/lang-python@6.2.1",
+      "dependsOn": [
+        "@codemirror/state@6.7.6",
+        "@codemirror/autocomplete@6.20.4",
+        "@codemirror/language@6.13.1",
+        "@lezer/common@1.5.7",
+        "@lezer/python@1.1.20"
+      ]
+    },
+    {
+      "ref": "@codemirror/language@6.13.1",
+      "dependsOn": [
+        "@codemirror/state@6.7.6",
+        "@codemirror/streamparser@6.0.0",
+        "@codemirror/view@6.44.2",
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5",
+        "@lezer/lr@1.4.13",
+        "style-mod@4.1.5"
+      ]
+    },
+    {
+      "ref": "@codemirror/legacy-modes@6.5.5",
+      "dependsOn": [
+        "@codemirror/streamparser@6.0.0"
+      ]
+    },
+    {
+      "ref": "@codemirror/lint@6.9.8",
+      "dependsOn": [
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "crelt@1.0.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/search@6.7.3",
+      "dependsOn": [
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "crelt@1.0.7"
+      ]
+    },
+    {
+      "ref": "@codemirror/state@6.7.6",
+      "dependsOn": [
+        "@marijn/find-cluster-break@1.0.4"
+      ]
+    },
+    {
+      "ref": "@codemirror/streamparser@6.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "@codemirror/view@6.44.2",
+      "dependsOn": [
+        "@codemirror/state@6.7.6",
+        "crelt@1.0.7",
+        "style-mod@4.1.5",
+        "w3c-keyname@2.2.8"
+      ]
+    },
+    {
+      "ref": "@fontsource-variable/jetbrains-mono@5.3.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "@lezer/common@1.5.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "@lezer/css@1.3.9",
+      "dependsOn": [
+        "@lezer/common@1.5.7",
+        "@lezer/lr@1.4.13",
+        "@lezer/highlight@1.2.5"
+      ]
+    },
+    {
+      "ref": "@lezer/highlight@1.2.5",
+      "dependsOn": [
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@lezer/html@1.3.13",
+      "dependsOn": [
+        "@lezer/lr@1.4.13",
+        "@lezer/highlight@1.2.5",
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@lezer/javascript@1.5.7",
+      "dependsOn": [
+        "@lezer/lr@1.4.13",
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5"
+      ]
+    },
+    {
+      "ref": "@lezer/json@1.0.3",
+      "dependsOn": [
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5",
+        "@lezer/lr@1.4.13"
+      ]
+    },
+    {
+      "ref": "@lezer/lr@1.4.13",
+      "dependsOn": [
+        "@lezer/common@1.5.7"
+      ]
+    },
+    {
+      "ref": "@lezer/markdown@1.8.3",
+      "dependsOn": [
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5"
+      ]
+    },
+    {
+      "ref": "@lezer/php@1.0.6",
+      "dependsOn": [
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5",
+        "@lezer/lr@1.4.13"
+      ]
+    },
+    {
+      "ref": "@lezer/python@1.1.20",
+      "dependsOn": [
+        "@lezer/common@1.5.7",
+        "@lezer/lr@1.4.13",
+        "@lezer/highlight@1.2.5"
+      ]
+    },
+    {
+      "ref": "@lydell/node-pty@1.2.0-beta.18",
+      "dependsOn": [
+        "@lydell/node-pty-darwin-arm64@1.2.0-beta.18",
+        "@lydell/node-pty-darwin-x64@1.2.0-beta.18"
+      ]
+    },
+    {
+      "ref": "@lydell/node-pty-darwin-arm64@1.2.0-beta.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "@lydell/node-pty-darwin-x64@1.2.0-beta.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "@marijn/find-cluster-break@1.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "@replit/codemirror-indentation-markers@6.5.3",
+      "dependsOn": [
+        "@codemirror/language@6.13.1",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2"
+      ]
+    },
+    {
+      "ref": "@replit/codemirror-minimap@0.5.2",
+      "dependsOn": [
+        "@codemirror/language@6.13.1",
+        "@codemirror/lint@6.9.8",
+        "@codemirror/state@6.7.6",
+        "@codemirror/view@6.44.2",
+        "@lezer/common@1.5.7",
+        "@lezer/highlight@1.2.5",
+        "crelt@1.0.7"
+      ]
+    },
+    {
+      "ref": "@xterm/addon-fit@0.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "@xterm/addon-web-links@0.12.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "@xterm/xterm@6.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "crelt@1.0.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "diff@8.0.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "ignore@7.0.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "lucide-react@0.468.0",
+      "dependsOn": [
+        "react@19.3.1"
+      ]
+    },
+    {
+      "ref": "pyright@1.1.414",
+      "dependsOn": []
+    },
+    {
+      "ref": "react@19.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "react-dom@19.3.1",
+      "dependsOn": [
+        "react@19.3.1",
+        "scheduler@0.28.0"
+      ]
+    },
+    {
+      "ref": "scheduler@0.28.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "style-mod@4.1.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "typescript@5.9.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "typescript-language-server@6.1.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "w3c-keyname@2.2.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "ws@8.23.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "zustand@5.1.0",
+      "dependsOn": [
+        "react@19.3.1"
+      ]
+    }
+  ]
+}
