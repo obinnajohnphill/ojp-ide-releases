@@ -1,0 +1,33 @@
+OJP IDE 1.3.0 — desktop release
+App identifier: com.ojp.ide
+Build date: 26 December 2026
+Source build commit: ff89de6 (application code 8e1bbe5)
+Platforms: macOS (universal, arm64, x64), Windows 10/11 x64, Linux x86_64/amd64
+
+Downloads
+- OJP-IDE-1.3.0-arm64.dmg  136,989,817 bytes  sha256 14d1890e0802ba42580af9a4d02b05cc389b79e9c2208f1f2f2c1b3447fbf3d5
+- OJP-IDE-1.3.0-arm64.zip  135,867,583 bytes  sha256 ce158385f04dccffd6918e79a25091474e3c72b1a5f11ef2f4310a6eef28ea34
+- OJP-IDE-1.3.0-x64.dmg  144,525,008 bytes  sha256 9eb9bcf293a869d03c3863716e590b9eb62eac87e67db91c42899b59c007c91d
+- OJP-IDE-1.3.0-x64.zip  143,415,616 bytes  sha256 3e0db966ee48cc37ee9da4d921a2dff9bb95f4110acef24f4facc035e0dde165
+- OJP-IDE-1.3.0-universal.dmg  240,767,537 bytes  sha256 c7f0431af1b2e8ba006605392b987a19a19551b68fdc89432777bbebfa2ee643
+- OJP-IDE-1.3.0-universal.zip  236,356,973 bytes  sha256 7462a067a4e40f71cac1470582eaee2285148802bae899253e50b2aefab68a06
+- OJP-IDE-Setup-1.3.0-x64.exe  136,357,073 bytes  sha256 44a90654678478342af50a2cb21d5902a0ea875f8caf39bae63ec5d7c5fe8c95
+- OJP-IDE-1.3.0-x86_64.AppImage  141,608,116 bytes  sha256 726d1eec680690b2e0d9bc6abd888703fd56a9c194cbd912821b69a3314dd7cf
+- OJP-IDE-1.3.0-amd64.deb  111,323,840 bytes  sha256 dedebc1463d9315403818b224d1c2e60cc8453446a63eedd31b54ecf21ba556e
+
+Signing status
+- macOS: Developer ID signed (Obinna Johnphill, team PXB5V7FW3K), hardened runtime, secure timestamps; app bundles and DMGs notarized by Apple and stapled; Gatekeeper accepted.
+- Windows: UNSIGNED NSIS installer (founder-approved policy); SmartScreen may warn; native Windows Defender/install/launch smoke was not available on this host for 1.3.0.
+- Linux: OpenPGP signed and verified with OJP Applications Ltd release key (fingerprint ECD39471972E02C97FA953C9795F4FCD02840395); verify SHA256SUMS-linux.txt + .asc and each .asc.
+
+What is new in 1.3.0 (OJP Sovereign AI Ecosystem)
+- OJP Auto is the default agent/model; verifies signed OJP ecosystem registry 2026.12.26.1 and routes only to verified OJP Model-family deployments on the configured OJP AI Engine.
+- External providers disabled by default; explicit enablement, consent and allow-external policy required; never auto-selected or used as fallback.
+- Settings schema v2 migration preserves explicit external choices; setup wizard builds pinned OJP AI Model 0.8.0; registry refresh/cache validation and provenance UI.
+- No verified OJP vision model, dedicated reranker weights or hosted inference service is claimed.
+
+Install
+macOS: open the DMG (Universal recommended), drag OJP IDE to Applications and launch. Windows: run NSIS setup. Linux: chmod +x AppImage or install deb. Existing licences/settings are preserved.
+
+Copyright © 2026 OJP Applications Ltd. All rights reserved.
+OJP IDE is proprietary software; see EULA.md and THIRD_PARTY_NOTICES.md.
