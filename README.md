@@ -2,6 +2,21 @@
 
 Public distribution repository for OJP Applications Ltd desktop releases.
 
+## Latest release: OJP IDE 1.3.1 (26 December 2026)
+
+OJP IDE 1.3.1 fixes the 1.3.0 Windows installer crash and implements the OJP Sovereign AI Ecosystem: **Powered by OJP Model.
+OJP Models by default. External models by choice.** OJP Auto is the default
+agent/model, verifies the signed OJP Model registry (2026.12.26.2) and routes
+only to verified OJP Model-family deployments; external providers require
+explicit enablement and consent and are never auto-selected or used as fallback.
+1.3.1 fixes the 1.3.0 Windows NSIS installer crash using unified NSIS 1.2.1.
+macOS Universal/arm64/Intel packages are Developer ID signed, notarized by Apple
+and stapled; Windows x64 NSIS is unsigned (founder-approved); Linux AppImage/deb
+are OpenPGP signed and verified. See the v1.3.1 GitHub release assets,
+SHA256SUMS.txt, SHA256SUMS-linux.txt(.asc), BUILD-INFO.txt and sbom.cdx.json.
+
+Public distribution repository for OJP Applications Ltd desktop releases.
+
 ## Latest release: OJP IDE 1.3.0 (26 December 2026)
 
 OJP IDE 1.3.0 implements the OJP Sovereign AI Ecosystem: **Powered by OJP Model.
